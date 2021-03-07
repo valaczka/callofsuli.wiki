@@ -8,8 +8,7 @@ Telepítés közben a Google Play Protect ellenőrzi a kártékony alkalmazások
 
 ## Telepítés
 
-Innen tudod letölteni az applikációt: [callofsuli-v2.94-demo.apk]
-(https://github.com/valaczka/callofsuli/releases/download/v2.94-demo/callofsuli-v2.94-demo.apk)
+Innen tudod letölteni az applikációt: [callofsuli-v2.94-demo.apk](https://github.com/valaczka/callofsuli/releases/download/v2.94-demo/callofsuli-v2.94-demo.apk)
 
 ## Használat
 
